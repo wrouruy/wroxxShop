@@ -1,0 +1,40 @@
+.Footer-root{
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    justify-content: start;
+    background-color: #101010;
+    color: rgb(241, 241, 241);
+    font-weight: 700;
+    padding: 20px 5vw;
+    gap: 5vw;
+    margin-top: 100px;
+
+    & .column{
+        gap: 10px;
+        max-width: 400px;
+    }
+    & img{
+        height: 40px;
+        margin: 0 4px;
+    }
+    & a{
+        text-decoration: none;
+    }
+    & .bottomFooter{
+        width: 100%;
+        display: flex;
+        gap: 20vw;
+        justify-content: center;
+    }
+}
+@media screen and (width < 800px) {
+    .Footer-root{
+        flex-direction: column;
+        gap: 50px;
+
+        & .bottomFooter{
+            justify-content: start;
+        }
+    }
+}

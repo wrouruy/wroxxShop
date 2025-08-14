@@ -1,0 +1,59 @@
+.Header-root{
+    width: 100%;
+    height: 70px;
+    background-color: #101010;
+    position: sticky;
+    top: 0;
+    left: 0;
+    display: flex;
+    padding: 0 5vw;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+
+    & input{
+        width: 25vw;
+        min-width: 200px;
+        padding: 8px;
+        font-size: 15px;
+        border: none;
+        outline: none;
+        border-radius: 5px;
+        margin: 0 2.5px;
+    }
+    & .searchBtn{
+        padding: 8px 10px;
+        font-size: 15px;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        font-weight: 500;
+        background-color: #B8B8B8;
+        transition: 200ms;
+        margin: 0 2.5px;
+
+        &:hover{
+            background-color: #9c9c9c;
+        }
+    }
+    & i{
+        font-size: 25px;
+        color: white;
+        cursor: pointer;
+        width: 50px;
+        padding: 10px;
+        border-radius: 10px;
+        transition: 200ms;
+
+        &:hover{
+            background-color: #585858;
+        }
+    }
+}
+@media screen and (width < 600px) {
+    .Header-root{
+        & .cartBtn-Header{
+            display: none;
+        }
+    }
+}

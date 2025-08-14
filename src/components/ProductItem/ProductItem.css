@@ -1,0 +1,62 @@
+.ProductItem-root{
+    max-width: 500px;
+    padding: 0 0 40px 0;
+    display: flex;
+    flex-direction: column;
+    border: 3px solid rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    cursor: pointer;
+    transition: 300ms;
+    user-select: text;
+
+    &:hover{
+        transform: scale(1.01);
+    }
+    & h1::selection, & h3::selection{
+        background-color: black;
+        color: white;
+    }
+    & img {
+        width: auto;
+        max-height: 250px;
+        object-fit: contain;
+        padding: 30px;
+        user-select: none;
+    }
+    & .column{
+        height: 100px;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 0 20px 0 20px;
+
+        & h1{
+            overflow-y: scroll;
+            font-size: 20px;
+            width: 400px;
+            font-weight: 600;
+        }
+    }
+    & .row{
+        gap: 10px;
+        align-items: center;
+
+        & button{
+            background-color: #0A5C36;
+            padding: 5px 15px;
+            cursor: pointer;
+            border: none;
+            font-size: 15px;
+            font-weight: 700;
+            color: white;
+            border-radius: 4px;
+            transition: 350ms;
+
+            &:hover{
+                transform: scale(1.02);
+            }
+        }
+    }
+}

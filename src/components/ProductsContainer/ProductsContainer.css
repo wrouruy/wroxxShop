@@ -1,0 +1,39 @@
+.ProductsContainer-root{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+
+    & .container{
+        width: 100%;
+        gap: 20px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        border-top: 2px solid rgba(0, 0, 0, 0.4);
+        padding: 10px 0;
+        margin: 10px 0;
+    }
+    & select{
+        width: 150px;
+        background-color: #dbdbdb;
+        border: none;
+        padding: 5px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    & .reloadBtn{
+        border: none;
+        background-color: #dbdbdb;
+        padding: 5px;
+        transition: 200ms;
+        cursor: pointer;
+        border-radius: 5px;
+        
+        &:hover{
+            background-color: #d1d1d1;
+        }
+    }
+}
